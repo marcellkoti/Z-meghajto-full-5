@@ -1,0 +1,20 @@
+body{
+    background-color: antiquewhite;
+}
+.main{
+    width:1000px;
+    border: 2px solid green;
+    border-radius: 25px;
+    margin: 20px auto;
+    padding: 15px;
+    box-shadow:20px 20px darkgreen;
+}
+
+h1,h2{
+    text-align:center;
+}
+
+
+
+
+
